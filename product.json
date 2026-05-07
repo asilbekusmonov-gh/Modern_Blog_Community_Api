@@ -1,0 +1,98 @@
+[
+{
+    "model": "apps.product",
+    "pk": 1,
+    "fields": {
+        "title": "samsungs21",
+        "description": "great",
+        "price": 233,
+        "category": 1,
+        "is_active": true,
+        "created_at": "2026-04-29T10:05:28.834Z"
+    }
+},
+{
+    "model": "apps.product",
+    "pk": 2,
+    "fields": {
+        "title": "samsungs21",
+        "description": "great",
+        "price": 233,
+        "category": 1,
+        "is_active": true,
+        "created_at": "2026-04-29T10:07:52.531Z"
+    }
+},
+{
+    "model": "apps.product",
+    "pk": 3,
+    "fields": {
+        "title": "samsungs21",
+        "description": "great",
+        "price": 233,
+        "category": 1,
+        "is_active": true,
+        "created_at": "2026-04-29T10:12:50.797Z"
+    }
+},
+{
+    "model": "apps.product",
+    "pk": 4,
+    "fields": {
+        "title": "samsungs21",
+        "description": "great",
+        "price": 233,
+        "category": 1,
+        "is_active": true,
+        "created_at": "2026-04-29T10:13:29.432Z"
+    }
+},
+{
+    "model": "apps.product",
+    "pk": 5,
+    "fields": {
+        "title": "samsungs21",
+        "description": "great",
+        "price": 233,
+        "category": 1,
+        "is_active": true,
+        "created_at": "2026-04-29T10:17:22.852Z"
+    }
+},
+{
+    "model": "apps.product",
+    "pk": 6,
+    "fields": {
+        "title": "samsungs21",
+        "description": "great",
+        "price": 233,
+        "category": 1,
+        "is_active": true,
+        "created_at": "2026-04-29T10:19:20.634Z"
+    }
+},
+{
+    "model": "apps.product",
+    "pk": 7,
+    "fields": {
+        "title": "samsungs21",
+        "description": "great",
+        "price": 233,
+        "category": 1,
+        "is_active": true,
+        "created_at": "2026-04-29T10:21:01.040Z"
+    }
+},
+{
+    "model": "apps.product",
+    "pk": 8,
+    "fields": {
+        "title": "samsungs21",
+        "description": "great",
+        "price": 233,
+        "category": 1,
+        "is_active": true,
+        "created_at": "2026-04-29T10:21:01.543Z"
+    }
+}
+]

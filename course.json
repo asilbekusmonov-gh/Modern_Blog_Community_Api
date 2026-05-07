@@ -1,0 +1,17 @@
+[
+{
+    "model": "apps.course",
+    "pk": 2,
+    "fields": {
+        "title": "lesson",
+        "description": "great lesson",
+        "instructor": 1,
+        "students_count": 21,
+        "is_published": true,
+        "skills": [
+            3,
+            4
+        ]
+    }
+}
+]
